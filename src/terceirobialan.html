@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre mim</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+
+    <style>
+        body {
+            
+            font-family: 'Edu VIC WA NT Hand', 'Roboto', sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            background-color: #7b7b7b;
+            padding: 10px 20px;
+            gap: 15px;
+            border-radius: 20px;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 1000px;
+            margin-bottom: 30px;
+            box-sizing: border-box;
+        }
+
+        .header-img {
+            width: 60px;
+            height: 60px;
+        }
+
+        .header-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .link {
+            padding: 8px 15px;
+            border-radius: 15px;
+            color: rgb(0, 166, 255);
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-decoration: none;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        section {
+            width: 100%;
+            max-width: 1000px;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            box-sizing: border-box;
+        }
+
+        #section1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .usuario-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            width: 100%;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        #section1 img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #7b7b7b;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .usuario-detalhes {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            min-width: 250px;
+        }
+
+        #section1 p {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 0;
+            color: #333;
+        }
+
+        .titulo-lembrancas h2 {
+            margin-bottom: 20px;
+            flex-direction: row;
+            font-size: 28px;
+            color: #444;
+        }
+
+        .imagens {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .imagens img {
+            border-radius: 15px;
+            border: 2px solid #7b7b7b;
+            height: 180px;
+            width: 100%;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .imagens img:hover {
+            transform: scale(1.03);
+        }
+
+        .imagens > div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 8px;
+        }
+
+        .imagens h5 {
+            margin: 0;
+            font-size: 16px;
+            text-align: center;
+            color: #555;
+        }
+
+        #section3 h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            text-align: center;
+            color: #444;
+        }
+
+        .container {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .section3-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            min-width: 300px;
+        }
+
+        #section3 img {
+            border: 2px solid #7b7b7b;
+            width: 450px;
+            max-width: 100%;
+            border-radius: 15px;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        #section3 h3 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #444;
+            margin: 0;
+        }
+
+        #section3 p {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #555;
+            margin: 0;
+        }
+
+        footer {
+            background: rgb(204, 206, 204);
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #7b7b7b;
+            width: 100%;
+            max-width: 1000px;
+            margin-top: auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #333;
+        }
+
+            header {
+                flex-direction: row;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .usuario-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            #section3 img {
+                width: 100%;
+            }
+
+            .imagens {
+               flex-direction: column;
+            }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-img">
+            <img src="https://i.pinimg.com/564x/49/e2/e5/49e2e56e4cdf1ad5c4625b4eafae435d.jpg" />
+        </div>
+        <div> 
+        <p>
+          Ryan Bento Preciliano
+        </p>
+    </div>
+    </header>
+
+    <section id="section1">
+        <div class="usuario-container">
+            <img src="Fotoryan.jpeg" alt="Ryan" title="Ryan" />
+            <div class="usuario-detalhes">
+                <p>Nome- Ryan Bento Preciliano</p>
+                <p>Idade- 15 anos / data de nascimento- 28/06/2010</p>
+                <p>Origem- Ivatuba, Paraná</p>
+                <p>Profissão- Estudante</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="section2">
+        <div class="titulo-lembrancas">
+            <h2>Lembranças</h2>
+        </div>
+        <div class="imagens">
+            <div>
+                <img src="4anoryan.jpeg" alt="Meu 4ano" title="Meu 4ano" />
+                <h5>Meu 4ano</h5>
+            </div>
+            <div>
+                <img src="treinoryan.jpeg" alt="meu treino" title="meu treino" />
+                <h5>meu treino</h5>
+            </div>
+            <div>
+                <img src="meuprimeirojuventude.jpeg" alt="meu primeiro juventude" title="meu primeiro juventude" />
+                <h5>meu primeiro juventude</h5>
+            </div>
+            <div>
+                <img src="zoologicopomerode.jpeg" alt="viagem pra Pomerode" title="viagem pra Pomerode" />
+                <h5>viagem pra Pomerode</h5>
+            </div>
+        </div>
+    </section>
+
+    <section id="section3">
+        <h2> Meu Sonho</h2>
+        <div class="container">
+            <img src="voltadosenhorJesus.jpg" alt="Alcançar o céu" title="Alcançar o céu" />
+            <div class="section3-container">
+                <h3>Alcançar o céu</h3>
+                <p>
+                   "Misericórdia não nos dá o que merecemos; <br />
+                    graça nos dá o que não merecemos." Hearther-Dawn Small <br />
+                   Nós não merecemos o céu, mas pela graça e pelo <br />
+                  Sacrifício de Jesus, nós alacnçaremos esse belo lugar! <br />
+                Eu espero reencontrar amigos e familiares, e por fim abraçar o meu Jesus.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>Copyright ©2025 TodosOsDiretosReservados@ryanbentopreciliano</p>
+    </footer>
+</body>
+</html>
